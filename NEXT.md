@@ -1,12 +1,12 @@
 # NEXT — mylearnbase
 
-**Updated:** 2026-10-25 · Playground reworked to action-first toys (committed, NOT pushed: user reviews first).
+**Updated:** 2026-12-25 · Portfolio split to efeerhie.com decided; Cycle 7 redirected.
 
 ## Next action
-**Plan Cycle 7** (`0017`) once the user brings a batch of co-op postings (2026-10-16: collecting into the job-scan
-inbox; `--level coop` was n=1, too thin to pick a lead role). DEADLINE = January co-op search. Collaborative cycle
-fed by an omni-me + ~/life logbook push; core = route each visitor (esp. recruiters) to what fits, surface skills.
-Source: `~/life/.../job_market/my_skills.csv`, curated subset only, no gaps. Ideas: skills map, `hero-flock`.
+**Cycle 7 needs a new purpose: ask the user.** The portfolio splits out (user, 2026-12-21/25): efeerhie.com becomes
+its own unindexed project repo (Zola, no theme), taking `/resume/` + PDF, `/projects/`, card, QR codes, JSON-LD
+person, and the old Cycle 7 core (route recruiters, surface skills). mylearnbase drops back to posts + Playground.
+Keep `/resume/` resolving as a redirect if any printed QR points at it. Why: `~/life/.../Application_Strategy_Notes.md` #9.
 
 ## Decisions in force
 - **Archived posts** (user 2026-10-13): `post.html` shows an "Archived" callout for `posts/archive/`; current
